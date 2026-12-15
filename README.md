@@ -25,6 +25,12 @@ cd THE_SDK
 make THE_MODEL
 ```
 
+For SDK 5.04behnd.4916 / Linux 5.15 AArch64 models (such as GT-BN96X), use:
+
+```bash
+source /home/docker/envs/bcm-hnd-ax-5.15.sh
+```
+
 For more info please check the [Asus Merlin official repository](https://github.com/RMerl/am-toolchains)
 
 # Build and test locally
